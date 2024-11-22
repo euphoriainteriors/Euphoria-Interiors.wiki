@@ -1,3 +1,3 @@
 Create a space that combines comfort, elegance, and functionality with Euphoria Interiors. Our bespoke designs feature luxurious furniture, sustainable materials, and smart solutions tailored to your needs. Whether enhancing cozy apartments or grand villas, we ensure every detail reflects sophistication and practicality. With a focus on innovation and timeless style, Euphoria Interiors brings your vision to life, offering unparalleled expertise in [bedroom interior design](https://www.linkedin.com/pulse/10-stunning-bedroom-furniture-designs-2025-euphoriainteriors-bad6c/) for modern living.
 
-![](https://www.euphoriainteriors.com/wp-content/uploads/2024/06/master-bedroom-interior-design-styled-habitat-dubai-uae.webp.webp)
+![](https://uaeinteriors.s3.me-central-1.amazonaws.com/wp-content/uploads/2023/03/08024801/Visualize-a-mod-bf0cfc9b-3a0d-4133-958d-ff434f2cdc1d.png)
